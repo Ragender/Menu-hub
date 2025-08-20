@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="nav-1">
+                <div class="logo">spicyFood🧉</div>
+                <ul class="links">
+                    <li>Home </li>
+                    <li>Menu</li>
+                    <li>Location</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div class="icons">
+                <i class="fa-solid fa-magnifying-glass">
+                </i> <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+        <div class="hero">
+            <div class="left">
+                <samp class="left-1">Are you Hungry ?</samp>
+                <samp class="left-2">Don't wait</samp>
+                <samp class="left-3"> Let’s start ordering food now</samp>
+                <button class="order-btn" onclick="goToMenu()"> check out Menu</button>
+
+            </div>
+            <div class="food" id="food"></div>
+        </div>
+        <div class="items">
+            <div id="food1"></div>
+            <div id="food2"></div>
+            <div id="food3"></div>
+            <div id="food4"></div>
+        </div>
+        <!-- <div id="menu" class="menu-section">
+            <h2>our menu</h2>
+            <p>coming soon: Briyani,Burger,Piza</p>
+        </div> -->
+    </div>
+
+    <script>
+        let food= document.getElementById("food");
+        let food1= document.getElementById("food1");
+        let food2= document.getElementById("food2");
+        let food3= document.getElementById("food3");
+        let food4= document.getElementById("food4");
+        food1.addEventListener("click", ()=>{
+            food.style.backgroundImage= "url('food1.png')";
+        });
+        food2.addEventListener("click", ()=>{
+            food.style.backgroundImage= "url('food2.png')";
+        });
+        food3.addEventListener("click", ()=>{
+            food.style.backgroundImage= "url('food3.png')";
+        });
+        food4.addEventListener("click", ()=>{
+            food.style.backgroundImage= "url('food4.png')";
+        });
+
+        function goToMenu() {  window.location.href = "menu.html";}
+
+    </script>
+</body>
+</html>

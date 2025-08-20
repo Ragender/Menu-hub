@@ -1,0 +1,50 @@
+.menu-page {
+    background: #ee0808;
+    color: white;
+    min-height: 100vh;
+    padding: 60px;
+    font-family: Arial, sans-serif;
+}
+.menu-page h1 {
+    color: orange;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.menu-list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    font-size: 24px;
+    gap: 200px;
+}
+.menu-list li {
+    margin-bottom: 10px;
+}
+.list{
+    padding: 20px 10px;
+    display: flex;
+    gap: 175px;
+ }
+.back-btn {
+    display: inline-block;
+    margin-top: 30px;
+    color: orange;
+    text-decoration:none;
+    font-size: 18px;
+    border: 1px solid orange;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+.back-btn:hover {
+    background-color: orange;
+    color: white;
+}
+.items-list{
+    display: flex;
+    gap: 150px;
+}
+#items-list1,#items-list2,#items-list3,#items-list4{
+    border: 2px solid white;
+    width: 100px;
+    height: 100px;
+}
